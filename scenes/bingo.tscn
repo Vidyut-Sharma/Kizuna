@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://b8gk66cjro23x"]
+
+[ext_resource type="Texture2D" uid="uid://cwyjxrrrbvjh7" path="res://assets/Character Sprites/sprite_1 4.png" id="1_4ofql"]
+[ext_resource type="Texture2D" uid="uid://dnfkb5nuifx1p" path="res://assets/Character Sprites/sprite_0 5.png" id="2_qdgjg"]
+[ext_resource type="Texture2D" uid="uid://ydb6mjs6ttpi" path="res://assets/Character Sprites/sprite_2 2.png" id="3_e16b3"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gckpl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_4ofql")
+}],
+"loop": 1,
+"name": &"back",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_qdgjg")
+}],
+"loop": 1,
+"name": &"front",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_e16b3")
+}],
+"loop": 1,
+"name": &"side",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m3akh"]
+size = Vector2(15, 31)
+
+[node name="bingo" type="Area2D" unique_id=461686586]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2008072115]
+sprite_frames = SubResource("SpriteFrames_gckpl")
+animation = &"front"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1887207877]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_m3akh")

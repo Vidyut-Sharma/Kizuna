@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://ds7ug3c1rp04g"]
+
+[ext_resource type="Script" uid="uid://cbewru46bjxk4" path="res://ofknee.gd" id="1_r2k8u"]
+[ext_resource type="Texture2D" uid="uid://0lcj0o25fmgq" path="res://assets/Character Sprites/sprite_1 2.png" id="2_wwk6p"]
+[ext_resource type="Texture2D" uid="uid://dib70sfxpt6ir" path="res://assets/Character Sprites/sprite_0 2.png" id="3_0xuli"]
+[ext_resource type="Texture2D" uid="uid://dsi4oofctb78" path="res://assets/Character Sprites/sprite_3.png" id="4_y6058"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gckpl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_wwk6p")
+}],
+"loop": 1,
+"name": &"back",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_0xuli")
+}],
+"loop": 1,
+"name": &"front",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_y6058")
+}],
+"loop": 1,
+"name": &"side",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m3akh"]
+size = Vector2(15, 32)
+
+[node name="ofknee" type="Area2D" unique_id=1996108884]
+script = ExtResource("1_r2k8u")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2136194584]
+sprite_frames = SubResource("SpriteFrames_gckpl")
+animation = &"side"
+frame_progress = 0.48415762
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1385204170]
+shape = SubResource("RectangleShape2D_m3akh")
