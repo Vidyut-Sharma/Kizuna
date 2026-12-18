@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://drst1j5sbkbh6"]
+
+[ext_resource type="Texture2D" uid="uid://cmomh4wxibp6y" path="res://assets/Character Sprites/sprite_1 10.png" id="1_sjkqd"]
+[ext_resource type="Texture2D" uid="uid://ynvvgc0ulv6e" path="res://assets/Character Sprites/sprite_0 10.png" id="2_unsrt"]
+[ext_resource type="Texture2D" uid="uid://muives4s0tf4" path="res://assets/Character Sprites/sprite_2 9.png" id="3_xhoyi"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qlg0r"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_sjkqd")
+}],
+"loop": 1,
+"name": &"back",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_unsrt")
+}],
+"loop": 1,
+"name": &"front",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_xhoyi")
+}],
+"loop": 1,
+"name": &"side",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tuyoq"]
+size = Vector2(17, 31.5)
+
+[node name="koalas" type="Area2D" unique_id=1413547874]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1845497270]
+sprite_frames = SubResource("SpriteFrames_qlg0r")
+animation = &"back"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=126650824]
+shape = SubResource("RectangleShape2D_tuyoq")

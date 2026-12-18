@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://bjuvhratvf8h5"]
+
+[ext_resource type="Texture2D" uid="uid://diwa0re2njnin" path="res://assets/Character Sprites/New Piskel (5).png" id="1_svk5y"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nhxoo"]
+atlas = ExtResource("1_svk5y")
+region = Rect2(22, 0, 22, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ieuq"]
+atlas = ExtResource("1_svk5y")
+region = Rect2(0, 0, 22, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pa2l1"]
+atlas = ExtResource("1_svk5y")
+region = Rect2(0, 32, 22, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gckpl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nhxoo")
+}],
+"loop": 1,
+"name": &"back",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ieuq")
+}],
+"loop": 1,
+"name": &"front",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pa2l1")
+}],
+"loop": 1,
+"name": &"side",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m3akh"]
+size = Vector2(16, 32)
+
+[node name="milind" type="Area2D" unique_id=136656047]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2074659629]
+position = Vector2(0, -23)
+sprite_frames = SubResource("SpriteFrames_gckpl")
+animation = &"side"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=83047455]
+position = Vector2(0, -23)
+shape = SubResource("RectangleShape2D_m3akh")
