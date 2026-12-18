@@ -32,7 +32,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tuyoq"]
-size = Vector2(17, 31.5)
+size = Vector2(17, 6.75)
 
 [node name="koalas" type="Area2D" unique_id=1413547874]
 
@@ -41,4 +41,5 @@ sprite_frames = SubResource("SpriteFrames_qlg0r")
 animation = &"back"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=126650824]
+position = Vector2(0, 12.375)
 shape = SubResource("RectangleShape2D_tuyoq")

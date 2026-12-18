@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b0lmanbfumrf0"
-path="res://.godot/imported/New Piskel (1).png-522a3aa58e81337293790df667f48676.ctex"
+uid="uid://bvebeninlii1m"
+path="res://.godot/imported/lit_post_effect.svg-1bdaef52ca3e5d0e2f60eeb5c8a1d6cf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/New Piskel (1).png"
-dest_files=["res://.godot/imported/New Piskel (1).png-522a3aa58e81337293790df667f48676.ctex"]
+source_file="res://addons/lit/icons/lit_post_effect.svg"
+dest_files=["res://.godot/imported/lit_post_effect.svg-1bdaef52ca3e5d0e2f60eeb5c8a1d6cf.ctex"]
 
 [params]
 
@@ -38,3 +38,6 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
+svg/scale=1.0
+editor/scale_with_editor_scale=false
+editor/convert_colors_with_editor_theme=false

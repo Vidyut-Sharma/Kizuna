@@ -33,7 +33,17 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_m3akh"]
-size = Vector2(16, 32.25)
+size = Vector2(10, 10.25)
+
+[sub_resource type="Gradient" id="Gradient_dqkch"]
+offsets = PackedFloat32Array(0.17692308, 0.4846154, 0.93846154)
+colors = PackedColorArray(1, 1, 1, 1, 0.7992682, 0.64808625, 0.097588874, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_5fyuf"]
+gradient = SubResource("Gradient_dqkch")
+fill = 1
+fill_from = Vector2(0.49226806, 0.4716495)
+fill_to = Vector2(0.87371135, 0.15979381)
 
 [node name="player" type="CharacterBody2D" unique_id=1282881395]
 script = ExtResource("1_dqkch")
@@ -43,10 +53,14 @@ sprite_frames = SubResource("SpriteFrames_gckpl")
 animation = &"side"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1252274407]
-position = Vector2(0, 0.125)
+position = Vector2(3, 11.125)
 shape = SubResource("RectangleShape2D_m3akh")
 debug_color = Color(1, 1, 1, 0)
 
-[node name="DirectionalLight2D" type="DirectionalLight2D" parent="." unique_id=891392797]
-energy = 0.18
-max_distance = 10359.0
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=657294100]
+texture_filter = 1
+position = Vector2(2, -1)
+scale = Vector2(1.4, 1.366)
+color = Color(0.8509804, 0.84313726, 0, 1)
+energy = 0.5
+texture = SubResource("GradientTexture2D_5fyuf")

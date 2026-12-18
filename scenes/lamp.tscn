@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cf2hsa2xvolj1"]
+
+[ext_resource type="Texture2D" uid="uid://ddj2kdpti0bqt" path="res://assets/Metro Station/lamp1on.png" id="1_72t4t"]
+
+[sub_resource type="Gradient" id="Gradient_72t4t"]
+offsets = PackedFloat32Array(0, 0.5, 0.97307694)
+colors = PackedColorArray(1, 1, 1, 1, 0.875859, 0.71800685, 0.33876285, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_60c0r"]
+gradient = SubResource("Gradient_72t4t")
+fill = 1
+fill_from = Vector2(0.47680414, 0.507732)
+fill_to = Vector2(0.8453608, 0.8943299)
+
+[node name="Sprite2D" type="Sprite2D" unique_id=1107024117]
+
+[node name="Lamp1On" type="Sprite2D" parent="." unique_id=1628095141]
+position = Vector2(8, 21)
+texture = ExtResource("1_72t4t")
+
+[node name="PointLight2D" type="PointLight2D" parent="Lamp1On" unique_id=2042183971]
+position = Vector2(-9.536743e-07, 6.999999)
+scale = Vector2(0.578125, 0.62499994)
+color = Color(0.8509804, 0.84313726, 0, 1)
+energy = 0.3
+texture = SubResource("GradientTexture2D_60c0r")
