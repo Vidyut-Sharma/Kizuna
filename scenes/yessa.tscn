@@ -32,7 +32,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gckpl"]
-size = Vector2(20, 31)
+size = Vector2(20, 7.5)
 
 [node name="yessa" type="Area2D" unique_id=1266182195]
 
@@ -42,5 +42,5 @@ sprite_frames = SubResource("SpriteFrames_gckpl")
 animation = &"front"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=470620153]
-position = Vector2(114, -21.5)
+position = Vector2(115, -10.25)
 shape = SubResource("RectangleShape2D_gckpl")

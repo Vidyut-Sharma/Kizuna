@@ -32,7 +32,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_m3akh"]
-size = Vector2(15, 31)
+size = Vector2(15, 7.5)
 
 [node name="bingo" type="Area2D" unique_id=461686586]
 
@@ -41,5 +41,5 @@ sprite_frames = SubResource("SpriteFrames_gckpl")
 animation = &"front"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1887207877]
-position = Vector2(0, 1)
+position = Vector2(0, 12.75)
 shape = SubResource("RectangleShape2D_m3akh")

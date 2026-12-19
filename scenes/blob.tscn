@@ -32,14 +32,15 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_m3akh"]
-size = Vector2(19, 30)
+size = Vector2(19, 8)
 
 [node name="blob" type="Area2D" unique_id=492622222]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=764278789]
 sprite_frames = SubResource("SpriteFrames_gckpl")
 animation = &"back"
+metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=461001705]
-position = Vector2(0, 1)
+position = Vector2(0, 12)
 shape = SubResource("RectangleShape2D_m3akh")

@@ -11,9 +11,8 @@ config_version=5
 [application]
 
 config/name="Kizuna"
-run/main_scene="uid://dm001nh20n8aj"
+run/main_scene="uid://0lsc674t5e2u"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://icon.svg"
 
 [display]
 

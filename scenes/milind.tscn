@@ -42,7 +42,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_m3akh"]
-size = Vector2(16, 32)
+size = Vector2(16, 9)
 
 [node name="milind" type="Area2D" unique_id=136656047]
 
@@ -52,5 +52,5 @@ sprite_frames = SubResource("SpriteFrames_gckpl")
 animation = &"side"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=83047455]
-position = Vector2(0, -23)
+position = Vector2(1, -11.5)
 shape = SubResource("RectangleShape2D_m3akh")

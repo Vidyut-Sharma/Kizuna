@@ -1,9 +1,70 @@
 [gd_scene format=3 uid="uid://0lsc674t5e2u"]
 
+[ext_resource type="Texture2D" uid="uid://bxr0vvyboeso1" path="res://Screenshot 2026-12-19 at 12.32.04 AM.png" id="1_1hatb"]
+[ext_resource type="Script" uid="uid://bj6qn4lf1q7ij" path="res://scenes/first_screen.gd" id="1_xwjmd"]
+[ext_resource type="Texture2D" uid="uid://dqqqlumufjbyb" path="res://assets/play_button!.png" id="2_cyoom"]
+[ext_resource type="Texture2D" uid="uid://delqo5qn3h1ud" path="res://assets/asobu.png" id="3_xwjmd"]
+[ext_resource type="Texture2D" uid="uid://dkm32yk33ka07" path="res://assets/story.png" id="4_c0301"]
+[ext_resource type="Texture2D" uid="uid://byipordeudj8k" path="res://assets/hanashi.png" id="5_53v0j"]
+
 [node name="first screen" type="Control" unique_id=1309024423]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = -2.0
+offset_bottom = -3.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_xwjmd")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1647273212]
+modulate = Color(0.2501373, 0.254095, 0.24245715, 1)
+layout_mode = 0
+offset_left = -681.0
+offset_top = -345.0
+offset_right = 1242.0
+offset_bottom = 735.0
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_1hatb")
+
+[node name="play" type="TextureButton" parent="." unique_id=1091156355]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -115.0
+offset_top = 19.000002
+offset_right = 285.0
+offset_bottom = 219.0
+grow_horizontal = 2
+scale = Vector2(0.83506966, 0.69013005)
+texture_normal = ExtResource("2_cyoom")
+texture_hover = ExtResource("3_xwjmd")
+
+[node name="quit" type="TextureButton" parent="." unique_id=210373816]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="story" type="TextureButton" parent="." unique_id=2095168486]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -67.0
+offset_top = -162.99998
+offset_right = 333.0
+offset_bottom = 37.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(0.48199672, 0.4559403)
+texture_normal = ExtResource("4_c0301")
+texture_hover = ExtResource("5_53v0j")
+
+[connection signal="pressed" from="play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="story" to="." method="_on_story_pressed"]
