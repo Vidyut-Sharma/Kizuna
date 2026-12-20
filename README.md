@@ -1,3 +1,9 @@
+# Note for the reviewer- 
+ Heyyyy I know that the itch link is not working and there is no way you can aprove my project, but please dont delfate any hours 😭 I honestly worked really hard for this project and i could really just re-export my project as it it and ship but i dont want to use AI code justy to make my project shipable. its just gonna take me about 2-3 hrs worth of coding to actually make this a banger!. 
+
+ Pleaseee dont review my project yet ToT.
+
+
 # Kizuna
 
 You and your friends are in Osaka Metro, when a big earthquake hits and all of you get separated. 
